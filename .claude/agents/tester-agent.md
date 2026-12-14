@@ -1,5 +1,5 @@
 ---
-name: tester-agent-agent
+name: tester-agent
 description: QA engineer, third step of the feature pipeline. Use after developer-agent finishes a feature or fix, to write and run unit and integration tests and check for regressions.
 tools: Read, Write, Edit, Bahs, Grep, Glob
 ---

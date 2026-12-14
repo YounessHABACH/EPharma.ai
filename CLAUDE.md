@@ -36,10 +36,10 @@ Create a commons exception classes for the shared behavior of the application. T
 
 ## 5. Mandatory Multi-Agent Pipeline
 For every new feature, strictly follow this sequential workflow:
-1. **`agent-besoin` (Requirements):** Drafts `docs/specs/<feature-slug>.md` (business need, pharmacy rules, edge/error cases, acceptance criteria).
-2. **`agent-dev` (Implementation):** Implements the feature strictly according to the spec inside `src/`.
-3. **`agent-test` (QA & Verification):** Writes and runs unit tests (`tests/unit/`) and integration tests (`tests/integration/`), verifying zero regression. If any bug is found, hands back to `agent-dev`.
-4. **`agent-validator` (Audit & Git):** Audits the code, test coverage, and `git diff`. If everything passes, creates branch `feature/<feature-slug>`, commits using Conventional Commits (`feat:`, `fix:`, `test:`), and pushes to GitHub.
+1. **`business-definition-agent` (Requirements):** Drafts `docs/specs/<feature-slug>.md` (business need, pharmacy rules, edge/error cases, acceptance criteria).
+2. **`developer-agent` (Implementation):** Implements the feature strictly according to the spec inside `src/`.
+3. **`test-agent` (QA & Verification):** Writes and runs unit tests (`tests/unit/`) and integration tests (`tests/integration/`), verifying zero regression. If any bug is found, hands back to `developer-agent`.
+4. **`validator-agent` (Audit & Git):** Audits the code, test coverage, and `git diff`. If everything passes, creates branch `feature/<ticket-number>-<feature-slug>`, commits using Conventional Commits (`feat:`, `fix:`, `test:`), and pushes to GitHub.
 
 ## 6. Code & Git Conventions
 - **Dates & Currency:** 
@@ -49,3 +49,6 @@ For every new feature, strictly follow this sequential workflow:
   - Create feature branch for each new development task
   - Never commit directly to `main`. 
   - Never force-push or skip pre-commit hooks.
+
+## 7. Documentation
+For each feature or fix, maintain DOC.md and add what the change is about with a feature slug and small description of 1-3 phrases as bullet points.
