@@ -23,11 +23,12 @@ If anything fails, stop: don't commit.
 
 Only when everything passes:
 
-1. Switch to `feature/<feature-slug>`, creating it if needed. Never commit to `main`.
+1. Switch to `feature/<ticket-number>-<feature-slug>`, creating it if needed. Never commit to `main`.
 2. Stage the feature's files by name, never with `git add .` or `git add -A`. Leave unrelated changes out and mention them.
 3. If there is multiple commits for the same feature branch, squash them into one before pushing.
 4. Commit using Conventional Commits (`feat:`, `fix:`, `test:`, `hotfix`).
-5. Push with `git push -u origin feature/<feature-slug>`.
+5. Push with `git push -u origin feature/<ticket-number>-<feature-slug>`.
+6. Pass the spec to the status `COMPLETED` in `docs/specs/<ticket-number>-<feature-slug>.md`.
 
 Never force-push, skip hooks, merge, or rewrite history. If a push fails, report the error.
 

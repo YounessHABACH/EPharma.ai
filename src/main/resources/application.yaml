@@ -1,3 +1,17 @@
 spring:
   application:
     name: E-Pharma
+  config:
+    import: "optional:file:./.env[.properties]"
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+pharmacy:
+  # Zone that defines "today" for expiry checks, e.g. Africa/Casablanca. Empty means the system zone.
+  time-zone: ${PHARMACY_TIME_ZONE:}
